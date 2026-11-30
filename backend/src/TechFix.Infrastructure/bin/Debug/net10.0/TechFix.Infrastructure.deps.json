@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "TechFix.Infrastructure/1.0.0": {
+        "runtime": {
+          "TechFix.Infrastructure.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TechFix.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,11 @@
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\bin\Debug\net10.0\TechFix.Domain.deps.json
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\bin\Debug\net10.0\TechFix.Domain.dll
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\bin\Debug\net10.0\TechFix.Domain.pdb
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\obj\Debug\net10.0\TechFix.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\obj\Debug\net10.0\TechFix.Domain.AssemblyInfoInputs.cache
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\obj\Debug\net10.0\TechFix.Domain.AssemblyInfo.cs
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\obj\Debug\net10.0\TechFix.Domain.csproj.CoreCompileInputs.cache
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\obj\Debug\net10.0\TechFix.Domain.dll
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\obj\Debug\net10.0\refint\TechFix.Domain.dll
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\obj\Debug\net10.0\TechFix.Domain.pdb
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\obj\Debug\net10.0\ref\TechFix.Domain.dll
