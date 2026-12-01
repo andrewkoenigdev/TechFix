@@ -31,3 +31,4 @@ C:\Users\andre\Documents\TechFix\backend\src\TechFix.Api\obj\Debug\net10.0\refin
 C:\Users\andre\Documents\TechFix\backend\src\TechFix.Api\obj\Debug\net10.0\TechFix.Api.pdb
 C:\Users\andre\Documents\TechFix\backend\src\TechFix.Api\obj\Debug\net10.0\TechFix.Api.genruntimeconfig.cache
 C:\Users\andre\Documents\TechFix\backend\src\TechFix.Api\obj\Debug\net10.0\ref\TechFix.Api.dll
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Api\obj\Debug\net10.0\TechFix.Api.sourcelink.json

@@ -9,3 +9,7 @@ C:\Users\andre\Documents\TechFix\backend\src\TechFix.Infrastructure\obj\Debug\ne
 C:\Users\andre\Documents\TechFix\backend\src\TechFix.Infrastructure\obj\Debug\net10.0\refint\TechFix.Infrastructure.dll
 C:\Users\andre\Documents\TechFix\backend\src\TechFix.Infrastructure\obj\Debug\net10.0\TechFix.Infrastructure.pdb
 C:\Users\andre\Documents\TechFix\backend\src\TechFix.Infrastructure\obj\Debug\net10.0\ref\TechFix.Infrastructure.dll
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Infrastructure\bin\Debug\net10.0\TechFix.Infrastructure.runtimeconfig.json
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Infrastructure\obj\Debug\net10.0\TechFix.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Infrastructure\obj\Debug\net10.0\TechFix.Infrastructure.sourcelink.json
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Infrastructure\obj\Debug\net10.0\TechFix.Infrastructure.genruntimeconfig.cache

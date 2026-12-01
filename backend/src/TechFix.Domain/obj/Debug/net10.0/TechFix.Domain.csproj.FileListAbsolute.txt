@@ -9,3 +9,4 @@ C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\obj\Debug\net10.0\Te
 C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\obj\Debug\net10.0\refint\TechFix.Domain.dll
 C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\obj\Debug\net10.0\TechFix.Domain.pdb
 C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\obj\Debug\net10.0\ref\TechFix.Domain.dll
+C:\Users\andre\Documents\TechFix\backend\src\TechFix.Domain\obj\Debug\net10.0\TechFix.Domain.sourcelink.json
